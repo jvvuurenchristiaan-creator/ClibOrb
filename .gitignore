@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+ClipOrb.exe
+ClipOrb.zip
+*.pfx
+*.p12
+orb.json
+settings.json
+clips/
